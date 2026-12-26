@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --island-bg: #ffffff;
+    --island-shadow: 0px 0px 0.93px rgba(0, 0, 0, 0.17), 0px 0px 3.12px rgba(0, 0, 0, 0.08), 0px 7px 14px rgba(0, 0, 0, 0.05);
+    --island-border: rgba(0, 0, 0, 0.06);
+    --brand-primary: #6965db;
+    --brand-primary-hover: #5b57d1;
+    --brand-soft: #e0dfff;
+    --brand-soft-text: #030064;
+    --text-primary: #1b1b1f;
+    --text-secondary: #6c6c75;
+    --surface-hover: #f1f0ff;
+    --surface-muted: #f5f5f7;
+    --divider: #ebebef;
+  }
+
+  .dark {
+    --island-bg: #232329;
+    --island-shadow: 0px 0px 0.93px rgba(0, 0, 0, 0.4), 0px 0px 3.12px rgba(0, 0, 0, 0.25), 0px 7px 14px rgba(0, 0, 0, 0.35);
+    --island-border: rgba(255, 255, 255, 0.08);
+    --brand-primary: #6965db;
+    --brand-primary-hover: #7c78e6;
+    --brand-soft: #403e6a;
+    --brand-soft-text: #e0dfff;
+    --text-primary: #e3e3e8;
+    --text-secondary: #a1a1aa;
+    --surface-hover: #2e2d39;
+    --surface-muted: #2d2d35;
+    --divider: #35353f;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-hand {
+  font-family: "Patrick Hand", "Caveat", cursive, sans-serif;
+}
+
+.font-sans-clean {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.font-code {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.excalidraw-island {
+  background-color: var(--island-bg);
+  box-shadow: var(--island-shadow);
+  border: 1px solid var(--island-border);
+}
+
+/* Custom thin scrollbar for properties panel */
+.thin-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 140, 0.28);
+  border-radius: 9999px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 140, 0.45);
+}

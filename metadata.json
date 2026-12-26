@@ -1,0 +1,6 @@
+{
+  "name": "Excalidraw Painting Studio",
+  "description": "Hand-drawn style virtual whiteboard and painting studio with infinite canvas, core drawing tools, and instant guest real-time collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
